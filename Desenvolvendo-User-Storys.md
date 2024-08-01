@@ -1,3 +1,5 @@
+Redirecionamento: [Users Storys 1 ao 9](https://github.com/moncoress/DESAFIO-BEEDOO/blob/main/README.md#1%EF%B8%8F%E2%83%A3-user-story)
+
 ### Para escrever as User Storys do desafio, foi utilizado o acrônimo **INVEST**
 🔸Dessa forma pude garantir que elas ficassem **claras, bem estruturadas e alinhadas com as melhores práticas** de desenvolvimento ágil.
 
