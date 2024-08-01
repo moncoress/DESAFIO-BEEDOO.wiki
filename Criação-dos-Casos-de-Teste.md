@@ -1,3 +1,5 @@
+Redirecionamento: [Tabela de Casos de Teste](https://github.com/moncoress/DESAFIO-BEEDOO/blob/main/README.md#2%EF%B8%8F%E2%83%A3-tabela-de-casos-de-teste-e-evid%C3%AAncias-em-v%C3%ADdeo)
+
 ## Desenvolvendo os CTs
 Para otimizar o tempo, foi utilizada a técnica de Partição de Equivalência (também conhecida como teste de caixa preta) na realização dos testes exploratórios. Essa abordagem reduziu o número de casos de teste a um nível gerenciável, garantindo uma cobertura completa.
 
