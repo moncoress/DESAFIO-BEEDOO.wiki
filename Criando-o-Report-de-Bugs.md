@@ -6,7 +6,7 @@ Os bugs também estão na tabela de Casos de Teste, num link interativo que redi
 
 ---
 
-### Encontrando as Inconsistências
+### Encontrando Inconsistências
 Além da abordagem de testes exploratórios, utilizando Partição de Equivalência (exemplificada na página [Wiki de Casos de Teste](https://github.com/moncoress/DESAFIO-BEEDOO/wiki/Cria%C3%A7%C3%A3o-dos-Casos-de-Teste)), combinei outros tipos de teste para me auxiliar na identificação dos bugs.
 
 **🔸Testes Funcionais, Não Funcionais, de Aceitação e Integração de Links**
