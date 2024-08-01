@@ -1,5 +1,4 @@
-# Criação dos Casos de Teste #
-
+## Desenvolvendo os CTs
 Para otimizar o tempo, foi utilizada a técnica de Partição de Equivalência (também conhecida como teste de caixa preta) na realização dos testes exploratórios. Essa abordagem reduziu o número de casos de teste a um nível gerenciável, garantindo uma cobertura completa.
 
 ### No que consiste a partição de equivalência?
