@@ -1,4 +1,4 @@
-[Redirecionamento: Registro de Bugs](https://github.com/moncoress/DESAFIO-BEEDOO/blob/main/README.md#3%EF%B8%8F%E2%83%A3-registro-de-bugs)
+Redirecionamento: [Registro de Bugs](https://github.com/moncoress/DESAFIO-BEEDOO/blob/main/README.md#3%EF%B8%8F%E2%83%A3-registro-de-bugs)
 
 ## Desenvolvendo os Reports de Bugs
 
