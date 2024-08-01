@@ -1,8 +1,8 @@
-## Para escrever as User Storys do desafio, foi utilizado o acrônimo **INVEST**
----
-Dessa forma pude garantir que elas sejam claras, bem estruturadas e alinhadas com as melhores práticas de desenvolvimento ágil.
+### Para escrever as User Storys do desafio, foi utilizado o acrônimo **INVEST**
+🔸Dessa forma pude garantir que elas ficassem **claras, bem estruturadas e alinhadas com as melhores práticas** de desenvolvimento ágil.
 
-A seguir estão os significados de cada letra do acrônimo:
+---
+### A seguir estão os significados de cada letra do acrônimo:
 
 - **Independente**: Cada user story deve ser autônoma e não depender de outras histórias para ser desenvolvida. Isso facilita o planejamento e a implementação sem a necessidade de esperar por outras partes do sistema.
 
